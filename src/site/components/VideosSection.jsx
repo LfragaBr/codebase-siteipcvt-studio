@@ -6,6 +6,7 @@ import { VideoCarousel } from "./VideoCarousel";
 
 const CANAL_HANDLE = "@IPCVTIgrejaPresbiteriana";
 const CANAL_URL = "https://www.youtube.com/@IPCVTIgrejaPresbiteriana";
+const AVATAR_LOCAL = `${import.meta.env.BASE_URL}avatar-youtube.png`;
 const DESCRICAO_PADRAO =
   "Canal da Igreja Presbiteriana Central em Vilar dos Teles...";
 const DADOS_PADRAO = {
@@ -82,6 +83,7 @@ export const VideosSection = ({ titulo = "Vídeos e pregações" }) => {
   const recentes = (site.midia.videosRecentes || []).filter((v) => v.id);
   const [aoVivo, setAoVivo] = useState(false);
   const [dadosCanal, setDadosCanal] = useState(DADOS_PADRAO);
+  const [avatarComErro, setAvatarComErro] = useState(false);
 
   useEffect(() => {
     const canalId = site.midia?.canalId;
@@ -127,16 +129,13 @@ export const VideosSection = ({ titulo = "Vídeos e pregações" }) => {
         <div className="overflow-hidden border border-line bg-elevated">
           <div className="flex flex-wrap items-center gap-4 border border-gold/25 bg-pine px-6 py-5 text-clara sm:gap-6 sm:px-8 sm:py-6">
             <div className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 border-gold/40 bg-gold text-noite sm:h-20 sm:w-20">
-              {dadosCanal.avatar ? (
+              {!avatarComErro ? (
                 <img
-                  src={dadosCanal.avatar}
-                  alt="Foto do canal IPCVT"
+                  src={AVATAR_LOCAL}
+                  alt="Foto oficial do canal IPCVT"
                   loading="lazy"
-                  referrerPolicy="no-referrer"
-                  className="h-full w-full object-cover"
-                  onError={() =>
-                    setDadosCanal((atuais) => ({ ...atuais, avatar: "" }))
-                  }
+                  className="h-full w-full rounded-full object-cover"
+                  onError={() => setAvatarComErro(true)}
                 />
               ) : (
                 <Youtube size={32} aria-hidden="true" />
