@@ -29,14 +29,14 @@ export const projetos = [
       "Participe da próxima visita — fale com a Junta Diaconal pelo WhatsApp para conhecer as datas.",
   },
   {
-    slug: "brecho",
-    titulo: "Brechó",
+    slug: "bazar",
+    titulo: "Bazar",
     icone: "shirt",
     descricaoCurta: "Roupas e itens a preços simbólicos em favor das ações sociais da igreja.",
     descricaoCompleta:
-      "O Brechó da igreja oferece roupas e itens doados a preços simbólicos, revertendo a renda em favor das ações sociais da Junta Diaconal. Uma forma de ajudar quem precisa com dignidade e sustentar os projetos da igreja.",
+      "O Bazar da igreja oferece roupas e itens doados a preços simbólicos, revertendo a renda em favor das ações sociais da Junta Diaconal. Uma forma de ajudar quem precisa com dignidade e sustentar os projetos da igreja.",
     comoParticipar:
-      "Doe roupas em bom estado ou compre no brechó — fale com a diaconia pelo WhatsApp.",
+      "Doe roupas em bom estado ou compre no Bazar — fale com a diaconia pelo WhatsApp.",
   },
 ];
 

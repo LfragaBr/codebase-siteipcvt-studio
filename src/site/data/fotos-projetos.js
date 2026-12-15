@@ -15,5 +15,5 @@ const referencias = [
 export const fotosProjetos = {
   "projeto-generosidade": [...referencias],
   "visita-ao-abrigo": [...referencias],
-  brecho: [...referencias],
+  bazar: [...referencias],
 };

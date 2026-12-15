@@ -15,7 +15,7 @@ const icones = { basket: ShoppingBasket, hand: HandHeart, shirt: Shirt };
 export default function AcoesSociais() {
   usePageTitle(
     "Ações Sociais — IP Central de Vilar dos Teles",
-    "A diaconia em ação: Projeto Generosidade, Visita ao Abrigo de Idosos e Brechó — e como ajudar."
+    "A diaconia em ação: Projeto Generosidade, Visita ao Abrigo de Idosos e Bazar — e como ajudar."
   );
   const [ativo, setAtivo] = useState(null);
 
