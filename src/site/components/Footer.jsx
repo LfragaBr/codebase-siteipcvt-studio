@@ -1,5 +1,5 @@
 import { Link } from "@/site/router";
-import { Cross, MapPin } from "lucide-react";
+import { Cross, MapPin, Instagram, Youtube, Facebook } from "lucide-react";
 import { Logo } from "./Logo";
 import { site } from "@/site/data/site";
 
@@ -13,6 +13,12 @@ const nav = [
   { to: "/quem-somos", label: "Quem Somos" },
 ];
 
+const socialIcons = {
+  Instagram,
+  YouTube: Youtube,
+  Facebook,
+};
+
 export const Footer = () => (
   <footer className="bg-pine text-clara" data-testid="site-footer">
     <div className="container-x grid grid-cols-1 gap-8 py-10 sm:gap-12 sm:py-16 md:grid-cols-12 sm:py-20 max-md:gap-5 max-md:py-7">
@@ -25,6 +31,30 @@ export const Footer = () => (
         <p className="mt-4 flex items-center gap-3 font-display text-lg italic text-gold sm:text-xl sm:mt-6 max-md:mt-3 max-md:text-base">
           <Cross size={16} aria-hidden="true" /> {site.lema}
         </p>
+
+        <div className="mt-5 max-md:mt-4">
+          <p className="mb-3 font-mono text-[10px] uppercase tracking-[0.2em] text-gold">
+            Canais digitais
+          </p>
+          <div className="flex flex-wrap gap-2">
+            {site.redes.map((rede) => {
+              const Icon = socialIcons[rede.nome];
+              return (
+                <a
+                  key={rede.nome}
+                  href={rede.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 border border-clara/25 bg-noite/25 px-3.5 py-2 text-xs font-medium text-clara transition-colors hover:border-gold hover:bg-gold hover:text-noite"
+                  aria-label={`Acessar ${rede.nome} da igreja (abre em nova aba)`}
+                >
+                  {Icon && <Icon size={14} strokeWidth={1.8} aria-hidden="true" />}
+                  {rede.nome}
+                </a>
+              );
+            })}
+          </div>
+        </div>
       </div>
 
       <nav className="md:col-span-3" aria-label="Rodapé — navegação">
