@@ -1,24 +1,26 @@
-# Codebase Migration Studio
+# IPCVT Site Studio
 
-/skill:migrate-external-project Source: code archive. Migrate the attached project into Lovable.
+Portal institucional da Igreja Presbiteriana Central em Vilar dos Teles.
 
-This project was built with [Lovable](https://lovable.dev).
+**Site publicado:** https://lfragabr.github.io/codebase-siteipcvt-studio/
 
-## Build with Lovable
+Este projeto é desenvolvido com [Lovable](https://lovable.dev) e sincronizado com o GitHub.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/d054c386-395b-41b1-93be-15df5cf77b2c).
+## Desenvolvimento
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Requer Node.js e npm.
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+git clone https://github.com/LfragaBr/codebase-siteipcvt-studio.git
+cd codebase-siteipcvt-studio
+npm install
 npm run dev
 ```
+
+## Build
+
+```sh
+npm run build
+```
+
+O deploy para GitHub Pages é executado automaticamente a cada push na branch `main`.

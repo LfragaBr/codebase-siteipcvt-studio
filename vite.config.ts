@@ -12,7 +12,7 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 export default defineConfig({
   vite: {
     // GitHub Pages publica este projeto em um subdiretório; no preview local, mantém "/".
-    base: process.env.GITHUB_ACTIONS ? "/codebase-migration-studio/" : "/",
+    base: process.env.GITHUB_ACTIONS ? "/codebase-siteipcvt-studio/" : "/",
   },
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
