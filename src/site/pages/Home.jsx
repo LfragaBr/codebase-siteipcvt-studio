@@ -14,6 +14,7 @@ import { VideosSection } from "@/site/components/VideosSection";
 import { HeroVideo } from "@/site/components/HeroVideo";
 import { SectionHeading } from "@/site/components/SectionHeading";
 import { site, imagens } from "@/site/data/site";
+import { galeria } from "@/site/data/galeria";
 import { useAgenda } from "@/site/hooks/useAgenda";
 import { proximosEventos } from "@/site/utils/ical";
 import { ministerios } from "@/site/data/ministerios";
@@ -306,7 +307,7 @@ export default function Home() {
             desc="Fotografias de referência, temporárias, até chegarmos às imagens oficiais da igreja."
           />
           <div className="mt-8 sm:mt-12">
-            <Gallery strip comBadge fotos={[{ url: imagens.hero, alt: "Luz do santuário" }, { url: imagens.comunidade, alt: "Adoração dominical" }, { url: imagens.comunhao, alt: "Comunhão em oração" }, { url: imagens.interior, alt: "Interior do templo" }, { url: imagens.cesta, alt: "Oferenda" }, { url: imagens.servico, alt: "Serviço comunitário" }]} />
+            <Gallery strip comBadge completa fotos={galeria.fotos} />
           </div>
         </div>
       </section>
